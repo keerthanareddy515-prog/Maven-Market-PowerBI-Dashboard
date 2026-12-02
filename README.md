@@ -27,3 +27,7 @@ Maven_Market_Analysis.pbix
 
 Author
 Keerthana N
+
+ Dashboard Preview
+
+![Maven Market Dashboard](Maven_Market_Dashboard.png)
